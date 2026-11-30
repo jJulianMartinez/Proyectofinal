@@ -1,0 +1,10 @@
+{
+  "negocio": "El Granado",
+  "productos": [
+    {"nombre": "Alverja congelada", "descripcion": "Opción práctica, lista para incorporar en tus preparaciones."},
+    {"nombre": "Alverja fresca", "descripcion": "Frescas, para recetas llenas de sabor."},
+    {"nombre": "Alverja partida", "descripcion": "Ideal para sopas, cremas y preparaciones tradicionales."},
+    {"nombre": "Alverja seca", "descripcion": "Producto de despensa que se conserva y usa en distintas recetas."},
+    {"nombre": "Mezcla de granos", "descripcion": "Combinación versátil para complementar tus comidas."}
+  ]
+}
